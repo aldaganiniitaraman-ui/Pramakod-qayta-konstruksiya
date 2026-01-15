@@ -1,0 +1,1 @@
+chrome-extension://jiidiaalihmmhddjgbnbgdfflelocpak/static/js/contentscript.js
